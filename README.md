@@ -3,7 +3,7 @@
 🎯 **Geometra e tecnico specializzato** con oltre 15 anni di esperienza nel settore pubblico e privato, con forte orientamento alla **topografia avanzata**, rilievi GNSS e con droni, gestione GIS e sviluppo software applicativo.  
 Appassionato di **sistemi di rilievo innovativi**, **GIS** e **tecnologie digitali per il territorio**.
 
-🌐 [www.disipio.io](http://www.disipio.io)
+🌐 [www.disipio.io](https://www.disipio.io) · 💼 [LinkedIn](https://www.linkedin.com/in/antoniodisipio/) · 🐙 [GitHub](https://github.com/AntonioDiSipio)
 
 ---
 
@@ -13,11 +13,12 @@ Appassionato di **sistemi di rilievo innovativi**, **GIS** e **tecnologie digita
 ![BIM](https://img.shields.io/badge/BIM-Revit-orange?logo=autodesk)
 ![3D](https://img.shields.io/badge/3D-3dsMax-lightgrey?logo=autodesk)
 ![Database](https://img.shields.io/badge/DB-PostgreSQL-blue?logo=postgresql)
+![Python](https://img.shields.io/badge/Python-QGIS%20%26%20Apps-3776AB?logo=python&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-Ubuntu-green?logo=ubuntu)
 ![Office](https://img.shields.io/badge/MS%20Office-Excel%20%7C%20Word%20%7C%20Outlook-yellow?logo=microsoft)
 
 - **Topografia avanzata** con strumentazioni GNSS e droni per rilievi di precisione  
-- **GIS & Database:** QGIS, PostgreSQL/PostGIS  
+- **GIS, WebGIS & Database:** QGIS, QGIS Server, LizMap, GeoServer, OpenLayers, PostgreSQL/PostGIS, SINFI  
 - **Sviluppo software:** plugin in Python per QGIS, applicativi Python stand-alone  
 - **Catasto:** Pregeo, Docfa, Voltura, Docte, Analist  
 - **Progettazione e modellazione digitale:** AutoCAD, Revit, 3DS Max  
@@ -69,15 +70,22 @@ Appassionato di **sistemi di rilievo innovativi**, **GIS** e **tecnologie digita
 ---
 
 ## 🎓 Istruzione e Formazione
-- 🎓 **Diploma di Geometra** – Luglio 2003  
-- 📜 **Abilitazione libera professione** – 2007  
+- 🎓 **Diploma di Geometra** – Luglio 2003, *I.I.S. Pomilio - Galiani - De Sterlich (Chieti)*  
+- 🚁 **Attestato Pilota Droni EASA – Open Category A1/A3** – ID `LUX-RP-19840915fhfk` (valido fino al 23/09/2030)  
+- 🌐 **Corso "webGIS Base. Come realizzare applicazioni di web mapping"** – TerreLogiche Srl, Dicembre 2024 (18 ore, Cod. `TLFOR-2024-K4365`)  
 - 📜 **Corso QGIS** – 2015  
 - 📜 **Coordinatore Sicurezza (CSP/CSE)** – 2011  
 - 📜 **Patentino Agente Immobiliare** – 2010  
+- 📜 **Abilitazione libera professione (Geometra)** – 2007  
 
 ---
 
-## 🚀 Progetti Significativi
+## 🚀 Progetti Significativi & Open Source
+- 🗺️ **[NCR-CadastralGML](https://github.com/AntonioDiSipio/NCR-CadastralGML)** – Plugin Python per QGIS (4.0+) per l'estrazione di dati catastali italiani GML da archivi regionali AdE o layer WFS.  
+- 🧭 **[qgis-basi-cartografiche](https://github.com/AntonioDiSipio/qgis-basi-cartografiche)** – Configurazioni XML per QGIS con connessioni WMS a cartografia catastale (AdE), ortofoto, CTR e vincoli Regione Abruzzo.  
+- 📐 **[Grandi_Origini_Catastali](https://github.com/AntonioDiSipio/Grandi_Origini_Catastali)** – Centri di emanazione catastali Cassini-Soldner: coordinate, parametri PROJ e importatore automatico per QGIS.  
+- 🏛️ **[codici_comuni](https://github.com/AntonioDiSipio/codici_comuni)** – Codici Belfiore (catastali) e ISTAT dei Comuni italiani in JSON e CSV, aggiornati settimanalmente.  
+- 🖨️ **[PrintFlow](https://github.com/AntonioDiSipio/PrintFlow)** – Applicazione desktop Windows per organizzare e stampare in sequenza file PDF e documenti Word.  
 - 🛰️ **Rilievi topografici GNSS e droni** – attività di precisione per infrastrutture e aree produttive.  
 - 🏗️ **Ricostruzione post-sisma L’Aquila** – rilievi topografici e supporto progettazione infrastrutture.  
 - 🌍 **Sistema GIS consortile** – sviluppo banca dati territoriale per la gestione delle aree industriali.  
@@ -101,7 +109,9 @@ Appassionato di **sistemi di rilievo innovativi**, **GIS** e **tecnologie digita
 - 📧 Email: [antonio.disipio@gmail.com](mailto:antonio.disipio@gmail.com)  
 - 🔗 PEC: [antonio.disipio@pec.it](mailto:antonio.disipio@pec.it)  
 - 📱 Tel: +39 333 9494056  
-- 🌐 Sito Web: [www.disipio.io](http://www.disipio.io)  
+- 🌐 Sito Web: [www.disipio.io](https://www.disipio.io)  
+- 💼 LinkedIn: [linkedin.com/in/antoniodisipio](https://www.linkedin.com/in/antoniodisipio/)  
+- 🐙 GitHub: [github.com/AntonioDiSipio](https://github.com/AntonioDiSipio)  
 
 ---
 
