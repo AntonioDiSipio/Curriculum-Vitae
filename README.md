@@ -1,4 +1,4 @@
-# Curriculim-Vitae
+# Curriculum-Vitae
 
 ---
 
