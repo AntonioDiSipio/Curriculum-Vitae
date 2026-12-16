@@ -105,11 +105,11 @@
       font-size: 11pt;
       font-variant: small-caps;
       color: var(--ink);
-      padding-top: 14px;
+      padding-top: 10px;
     }
 
     .sec-head .eu-right {
-      padding-top: 14px;
+      padding-top: 10px;
     }
 
     .sub-italic {
@@ -145,8 +145,8 @@
 
     .gap-row .eu-left,
     .gap-row .eu-right {
-      padding-top: 5px;
-      padding-bottom: 5px;
+      padding-top: 3px;
+      padding-bottom: 3px;
     }
 
     .tight-row .eu-left,
@@ -157,33 +157,35 @@
 
     .exp-sep .eu-left,
     .exp-sep .eu-right {
-      padding-top: 8px;
+      padding-top: 6px;
     }
 
     .footer-sign {
-      margin-top: 18px;
-      padding-top: 10px;
+      margin-top: 10px;
+      padding-top: 6px;
       border-top: 1px solid var(--soft-line);
-      font-size: 8.8pt;
+      font-size: 8.6pt;
       color: var(--muted);
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
       gap: 16px;
+      break-inside: avoid;
+      page-break-inside: avoid;
     }
 
     .footer-meta {
       display: flex;
       flex-direction: column;
-      gap: 6px;
+      gap: 5px;
     }
 
     .signature-script {
       font-family: 'Caveat', cursive;
-      font-size: 21px;
+      font-size: 20px;
       line-height: 1;
       color: var(--ink);
-      margin-top: 12px;
+      margin-top: 8px;
       white-space: nowrap;
     }
 
@@ -194,7 +196,7 @@
 
     @page {
       size: A4;
-      margin: 12mm 14mm 12mm 12mm;
+      margin: 10mm 13mm 10mm 11mm;
     }
 
     @media print {
