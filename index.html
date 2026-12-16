@@ -118,6 +118,23 @@
       gap: 20px;
     }
 
+    .side-name {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .avatar {
+      width: 84px;
+      height: 84px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #ffffff;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
+      margin-bottom: 10px;
+      display: block;
+    }
+
     .side-name h1 {
       font-size: 22px;
       font-weight: 700;
@@ -340,8 +357,13 @@
         background: var(--sidebar) !important;
         -webkit-print-color-adjust: exact;
         print-color-adjust: exact;
-        padding: 13mm 6mm 10mm 8mm;
-        gap: 13px;
+        padding: 11mm 6mm 9mm 8mm;
+        gap: 10px;
+      }
+      .avatar {
+        width: 72px;
+        height: 72px;
+        margin-bottom: 7px;
       }
       main.content {
         padding: 13mm 9mm 10mm 8mm;
@@ -375,6 +397,7 @@
   <div class="sheet">
     <aside class="sidebar">
       <div class="side-name">
+        <img class="avatar" src="profile.jpg" alt="Antonio Di Sipio" />
         <h1>Antonio Di Sipio</h1>
         <div class="role">Geometra · GIS &amp; Python</div>
       </div>
