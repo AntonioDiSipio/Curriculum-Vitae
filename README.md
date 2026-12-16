@@ -73,7 +73,7 @@ Appassionato di **sistemi di rilievo innovativi**, **GIS** e **tecnologie digita
 
 ## 🎓 Istruzione e Formazione
 - 🎓 **Diploma di Geometra** – Luglio 2003, *I.I.S. Pomilio - Galiani - De Sterlich (Chieti)*  
-- 🚁 **Attestato Pilota Droni EASA – Open Category A1/A3** – ID `LUX-RP-19840915fhfk` (valido fino al 23/09/2030)  
+- 🚁 **Attestato Pilota Droni EASA – Open Category A1/A3** (valido fino al 23/09/2030)  
 - 🌐 **Corso "webGIS Base. Come realizzare applicazioni di web mapping"** – TerreLogiche Srl, Dicembre 2024 (18 ore, Cod. `TLFOR-2024-K4365`)  
 - 📜 **Corso QGIS** – 2015  
 - 📜 **Coordinatore Sicurezza (CSP/CSE)** – 2011  
