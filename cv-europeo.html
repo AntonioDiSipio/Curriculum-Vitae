@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Formato Europeo CV – Antonio Di Sipio</title>
+  <link rel="icon" href="https://disipio.io/assets/logodisipiosvg.svg" type="image/svg+xml" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #111827;
+      --text: #1f2937;
+      --muted: #4b5563;
+      --line: #374151;
+      --soft-line: #d1d5db;
+      --bg: #eef2f6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, 'Inter', Helvetica, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 10.5pt;
+      line-height: 1.4;
+      padding: 20px 16px 48px;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .btn-black {
+      padding: 8px 16px;
+      border-radius: 6px;
+      background: #111827;
+      color: #ffffff;
+      border: 1px solid #111827;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 36px 42px;
+      box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+    }
+
+    .eu-row {
+      display: grid;
+      grid-template-columns: 33% 1fr;
+      gap: 0;
+    }
+
+    .eu-left {
+      padding-right: 14px;
+      text-align: right;
+      border-right: 1.5px solid var(--line);
+      padding-bottom: 8px;
+    }
+
+    .eu-right {
+      padding-left: 16px;
+      padding-bottom: 8px;
+    }
+
+    .eu-title-block {
+      font-weight: 700;
+      font-size: 12.5pt;
+      color: var(--ink);
+      line-height: 1.2;
+      font-variant: small-caps;
+    }
+
+    .eu-stars {
+      margin-top: 8px;
+      display: inline-block;
+    }
+
+    .eu-photo {
+      width: 78px;
+      height: 78px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 1.5px solid var(--soft-line);
+      float: right;
+    }
+
+    .sec-head .eu-left {
+      font-weight: 700;
+      font-size: 11pt;
+      font-variant: small-caps;
+      color: var(--ink);
+      padding-top: 14px;
+    }
+
+    .sec-head .eu-right {
+      padding-top: 14px;
+    }
+
+    .sub-italic {
+      font-size: 8.8pt;
+      font-style: italic;
+      color: var(--muted);
+      margin-top: 2px;
+      font-variant: normal;
+      font-weight: 400;
+    }
+
+    .label {
+      font-size: 9.5pt;
+      color: var(--ink);
+    }
+
+    .label-caps {
+      font-size: 9.5pt;
+      font-variant: small-caps;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .val {
+      font-size: 9.8pt;
+      color: var(--text);
+      text-align: justify;
+    }
+
+    .val strong {
+      color: var(--ink);
+    }
+
+    .gap-row .eu-left,
+    .gap-row .eu-right {
+      padding-top: 5px;
+      padding-bottom: 5px;
+    }
+
+    .tight-row .eu-left,
+    .tight-row .eu-right {
+      padding-top: 2px;
+      padding-bottom: 2px;
+    }
+
+    .exp-sep .eu-left,
+    .exp-sep .eu-right {
+      padding-top: 8px;
+    }
+
+    .footer-sign {
+      margin-top: 18px;
+      padding-top: 10px;
+      border-top: 1px solid var(--soft-line);
+      font-size: 8.8pt;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+    }
+
+    .footer-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .signature-script {
+      font-family: 'Caveat', cursive;
+      font-size: 21px;
+      line-height: 1;
+      color: var(--ink);
+      margin-top: 12px;
+      white-space: nowrap;
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    @page {
+      size: A4;
+      margin: 12mm 14mm 12mm 12mm;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .sheet {
+        max-width: none;
+        padding: 0;
+        box-shadow: none;
+      }
+      .eu-row {
+        break-inside: avoid;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <span style="font-size:12px; color:#4b5563;">Formato Europeo (Allegato B) – Antonio Di Sipio</span>
+    <div style="display:flex; gap:8px; flex-wrap:wrap;">
+      <a style="padding:8px 12px; border:1px solid #cbd5e1; border-radius:6px; background:#fff; color:#111827; font-size:11px; font-weight:600; text-decoration:none;" href="index.html">Versione Grafica</a>
+      <a style="padding:8px 12px; border:1px solid #cbd5e1; border-radius:6px; background:#fff; color:#111827; font-size:11px; font-weight:600; text-decoration:none;" href="cover-letter.html">Cover Letter</a>
+      <button class="btn-black" type="button" onclick="window.print()">Stampa / Salva PDF</button>
+    </div>
+  </div>
+
+  <div class="sheet">
+
+    <!-- Header -->
+    <div class="eu-row">
+      <div class="eu-left">
+        <div class="eu-title-block">
+          Formato europeo per il<br/>curriculum vitae
+        </div>
+        <div class="eu-stars" aria-hidden="true">
+          <svg width="46" height="32" viewBox="0 0 46 32">
+            <rect x="0.5" y="0.5" width="45" height="31" fill="none" stroke="#374151" stroke-width="0.8"/>
+            <g fill="#374151" transform="translate(23,16)">
+              <circle cx="0" cy="-10" r="1.1"/><circle cx="5" cy="-8.7" r="1.1"/><circle cx="8.7" cy="-5" r="1.1"/>
+              <circle cx="10" cy="0" r="1.1"/><circle cx="8.7" cy="5" r="1.1"/><circle cx="5" cy="8.7" r="1.1"/>
+              <circle cx="0" cy="10" r="1.1"/><circle cx="-5" cy="8.7" r="1.1"/><circle cx="-8.7" cy="5" r="1.1"/>
+              <circle cx="-10" cy="0" r="1.1"/><circle cx="-8.7" cy="-5" r="1.1"/><circle cx="-5" cy="-8.7" r="1.1"/>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="eu-right">
+        <img class="eu-photo" src="profile.jpg" alt="Antonio Di Sipio" />
+      </div>
+    </div>
+
+    <!-- INFORMAZIONI PERSONALI -->
+    <div class="eu-row sec-head">
+      <div class="eu-left">Informazioni personali</div>
+      <div class="eu-right"></div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">Nome</div>
+      <div class="eu-right val"><strong>DI SIPIO, Antonio</strong></div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">Indirizzo</div>
+      <div class="eu-right val">Miglianico (CH), Abruzzo, Italia</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">Telefono</div>
+      <div class="eu-right val">+39 333 9494056</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">E-mail / PEC</div>
+      <div class="eu-right val">antonio.disipio@gmail.com · PEC: antonio.disipio@pec.it</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">Sito web &amp; Profili</div>
+      <div class="eu-right val">www.disipio.io · linkedin.com/in/antoniodisipio · github.com/AntonioDiSipio</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">Nazionalità</div>
+      <div class="eu-right val">Italiana</div>
+    </div>
+
+    <!-- ESPERIENZA LAVORATIVA -->
+    <div class="eu-row sec-head">
+      <div class="eu-left">Esperienza lavorativa</div>
+      <div class="eu-right"></div>
+    </div>
+
+    <!-- Exp 1 -->
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Date (da – a)</div>
+      <div class="eu-right val"><strong>6 Luglio 2026 – Presente</strong></div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Nome e indirizzo del datore di lavoro</div>
+      <div class="eu-right val">A.R.A.P. Abruzzo – UT7 Val Pescara / Ortona (Cepagatti / Ortona)</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Tipo di azienda o settore</div>
+      <div class="eu-right val">Ente pubblico economico regionale – Sviluppo attività produttive</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Tipo di impiego</div>
+      <div class="eu-right val">Addetto allo Sportello / Geometra</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Principali mansioni e responsabilità</div>
+      <div class="eu-right val">Rilascio delle autorizzazioni per l'insediamento di aziende; pareri tecnici e nulla osta alla posa di infrastrutture e relativi a compendi industriali.</div>
+    </div>
+
+    <!-- Exp 2 -->
+    <div class="eu-row tight-row exp-sep">
+      <div class="eu-left label">• Date (da – a)</div>
+      <div class="eu-right val"><strong>Febbraio 2008 – 5 Luglio 2026</strong></div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Nome e indirizzo del datore di lavoro</div>
+      <div class="eu-right val">Consorzio per lo Sviluppo Industriale dell'Area Chieti–Pescara</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Tipo di azienda o settore</div>
+      <div class="eu-right val">Ente pubblico economico – Gestione aree industriali</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Tipo di impiego</div>
+      <div class="eu-right val">Geometra (tempo pieno)</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Principali mansioni e responsabilità</div>
+      <div class="eu-right val">Rilascio autorizzazioni e assegnazioni insediamenti produttivi; gestione patrimonio e ricognizione proprietà e aziende insediate; sviluppo e gestione del Sistema Informativo Territoriale (GIS/QGIS) e censimento reti SINFI.</div>
+    </div>
+
+    <!-- Exp 3 -->
+    <div class="eu-row tight-row exp-sep">
+      <div class="eu-left label">• Date (da – a)</div>
+      <div class="eu-right val"><strong>Gennaio 2018 – Gennaio 2019</strong></div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Nome e indirizzo del datore di lavoro</div>
+      <div class="eu-right val">A.R.A.P. Abruzzo</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Tipo di impiego</div>
+      <div class="eu-right val">Geometra</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Principali mansioni e responsabilità</div>
+      <div class="eu-right val">Collaborazione alla stesura della Zona Economica Speciale (Z.E.S.) e redazione varianti ai Piani Regolatori Territoriali.</div>
+    </div>
+
+    <!-- Exp 4 -->
+    <div class="eu-row tight-row exp-sep">
+      <div class="eu-left label">• Date (da – a)</div>
+      <div class="eu-right val"><strong>2008 – 2014</strong></div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Nome e indirizzo del datore di lavoro</div>
+      <div class="eu-right val">Studio Tecnico – Libera Professione (Miglianico, CH)</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Tipo di impiego</div>
+      <div class="eu-right val">Geometra Libero Professionista</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Principali mansioni e responsabilità</div>
+      <div class="eu-right val">Rilievi topografici con GNSS e stazione totale; rilievi e modellazione per infrastrutture stradali; collaborazioni ricostruzione post-sisma L'Aquila; progettazione architettonica, direzione lavori, pratiche catastali (Pregeo, Docfa) e frazionamenti.</div>
+    </div>
+
+    <!-- Exp 5 -->
+    <div class="eu-row tight-row exp-sep">
+      <div class="eu-left label">• Date (da – a)</div>
+      <div class="eu-right val"><strong>2004 – 2007</strong> (e Stage nel <strong>2002</strong> presso Studio Tecnico Ing. Nanni Remo, CH)</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Nome e indirizzo del datore di lavoro</div>
+      <div class="eu-right val">Europroject (CH)</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Tipo di impiego</div>
+      <div class="eu-right val">Tecnico</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Principali mansioni e responsabilità</div>
+      <div class="eu-right val">Rilievi topografici, frazionamenti, Pregeo, Docfa, supporto progettazione civile e pratiche edilizie (2002: progettazione edile con CAD).</div>
+    </div>
+
+    <!-- ISTRUZIONE E FORMAZIONE -->
+    <div class="eu-row sec-head" style="break-before: page; page-break-before: always;">
+      <div class="eu-left">Istruzione e formazione</div>
+      <div class="eu-right"></div>
+    </div>
+
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Date (da – a)</div>
+      <div class="eu-right val"><strong>Dicembre 2024</strong></div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Nome e tipo di istituto</div>
+      <div class="eu-right val">TerreLogiche Srl (Venturina Terme, LI)</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Principali materie / qualifica</div>
+      <div class="eu-right val">Corso "webGIS Base. Come realizzare applicazioni di web mapping" (18 ore) – QGIS Server, LizMap, GeoServer, OpenLayers · Cod. Attestato: TLFOR-2024-K4365</div>
+    </div>
+
+    <div class="eu-row tight-row exp-sep">
+      <div class="eu-left label">• Date · Qualifiche professionali</div>
+      <div class="eu-right val">
+        <strong>2015:</strong> Corso QGIS ·
+        <strong>2011:</strong> Abilitazione Coordinatore Sicurezza (CSP/CSE) ·
+        <strong>2010:</strong> Patentino Agente Immobiliare ·
+        <strong>2007:</strong> Abilitazione alla libera professione di Geometra
+      </div>
+    </div>
+
+    <div class="eu-row tight-row exp-sep">
+      <div class="eu-left label">• Date (da – a)</div>
+      <div class="eu-right val"><strong>Luglio 2003</strong></div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Nome e tipo di istituto</div>
+      <div class="eu-right val">I.I.S. "U. Pomilio - F. Galiani - R. de Sterlich" (Chieti)</div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Qualifica conseguita</div>
+      <div class="eu-right val"><strong>Diploma di Geometra</strong></div>
+    </div>
+
+    <!-- CAPACITA E COMPETENZE PERSONALI -->
+    <div class="eu-row sec-head">
+      <div class="eu-left">
+        Capacità e competenze personali
+        <div class="sub-italic">Acquisite nel corso della vita e della carriera ma non necessariamente riconosciute da certificati e diplomi ufficiali.</div>
+      </div>
+      <div class="eu-right"></div>
+    </div>
+
+    <div class="eu-row gap-row">
+      <div class="eu-left label-caps">Prima lingua</div>
+      <div class="eu-right val"><strong>Italiano</strong></div>
+    </div>
+
+    <div class="eu-row tight-row">
+      <div class="eu-left label-caps">Altre lingue</div>
+      <div class="eu-right val"><strong>Inglese</strong></div>
+    </div>
+    <div class="eu-row tight-row">
+      <div class="eu-left label">• Capacità di lettura / scrittura / orale</div>
+      <div class="eu-right val">Lettura: Buono (tecnico) · Scrittura: Elementare · Espressione orale: Elementare</div>
+    </div>
+
+    <div class="eu-row gap-row">
+      <div class="eu-left label-caps">
+        Capacità e competenze relazionali
+        <div class="sub-italic">Vivere e lavorare con altre persone, in team o allo sportello tecnico.</div>
+      </div>
+      <div class="eu-right val">
+        Spiccate capacità di relazione con imprese, tecnici professionisti, cittadini ed enti pubblici maturate allo sportello tecnico-amministrativo e nel lavoro multidisciplinare.
+      </div>
+    </div>
+
+    <div class="eu-row gap-row">
+      <div class="eu-left label-caps">
+        Capacità e competenze organizzative
+        <div class="sub-italic">Coordinamento di progetti, istruttorie e attività sul territorio.</div>
+      </div>
+      <div class="eu-right val">
+        Gestione autonoma di istruttorie tecnico-amministrative per insediamenti produttivi, rilievi topografici sul campo, pratiche catastali e banche dati territoriali.
+      </div>
+    </div>
+
+    <div class="eu-row gap-row">
+      <div class="eu-left label-caps">
+        Capacità e competenze tecniche
+        <div class="sub-italic">Con computer, strumentazioni e software specifici.</div>
+      </div>
+      <div class="eu-right val">
+        <strong>Topografia avanzata:</strong> GNSS, stazione totale, fotogrammetria con droni.<br/>
+        <strong>GIS, WebGIS &amp; Database:</strong> QGIS, QGIS Server, LizMap, GeoServer, OpenLayers, PostgreSQL/PostGIS, SINFI.<br/>
+        <strong>Sviluppo software:</strong> plugin Python per QGIS (PyQGIS) e applicativi stand-alone.<br/>
+        <strong>Catasto &amp; CAD/BIM:</strong> Pregeo, Docfa, Voltura, Docte, Analist, AutoCAD, Revit, 3DS Max.<br/>
+        <strong>Grafica &amp; Sistemi:</strong> Photoshop, Illustrator, GIMP, Windows, Linux/Ubuntu, MS Office.
+      </div>
+    </div>
+
+    <div class="eu-row gap-row">
+      <div class="eu-left label-caps">Patente o patenti</div>
+      <div class="eu-right val">
+        Attestato Pilota Droni <strong>EASA Open Category A1/A3</strong> (ID <code>LUX-RP-19840915fhfk</code>, valido fino al 23/09/2030).
+      </div>
+    </div>
+
+    <div class="eu-row gap-row">
+      <div class="eu-left label-caps">Ulteriori informazioni</div>
+      <div class="eu-right val">
+        Progetti WebGIS &amp; Open Source: <strong>disipio.io/geoai</strong> (Portale WebGIS catastale), <strong>NCR-CadastralGML</strong> (Plugin QGIS dati GML), <strong>qgis-basi-cartografiche</strong>, <strong>Grandi_Origini_Catastali</strong>, <strong>codici_comuni</strong>, <strong>PrintFlow</strong> (github.com/AntonioDiSipio).
+      </div>
+    </div>
+
+    <div class="footer-sign">
+      <div class="footer-meta">
+        <span>Autorizzo il trattamento dei dati personali ai sensi del GDPR (Reg. UE 2016/679).</span>
+        <span>Miglianico (CH), 16/12/2026</span>
+      </div>
+      <div class="signature-script">Antonio Di Sipio</div>
+    </div>
+
+  </div>
+
+</body>
+</html>

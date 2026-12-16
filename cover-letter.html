@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antonio Di Sipio – Lettera di Presentazione</title>
+  <link rel="icon" href="https://disipio.io/assets/logodisipiosvg.svg" type="image/svg+xml" />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0f172a;
+      --text: #334155;
+      --muted: #64748b;
+      --accent: #0f3d6e;
+      --line: #e2e8f0;
+      --sidebar: #f8fafc;
+      --bg: #eef2f6;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      font-size: 13.5px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      padding: 24px 16px 48px;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-black {
+      padding: 8px 16px;
+      border-radius: 6px;
+      background: var(--ink);
+      color: #ffffff;
+      border: 1px solid var(--ink);
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .sheet {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .letter-header {
+      background: var(--sidebar);
+      border-bottom: 1px solid var(--line);
+      padding: 28px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .letter-header h1 {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.02em;
+    }
+
+    .letter-header .role {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-top: 2px;
+    }
+
+    .header-contacts {
+      text-align: right;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .header-contacts a {
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    main.letter-body {
+      padding: 36px 40px 40px;
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 24px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .subject {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    p {
+      margin-bottom: 14px;
+      text-align: justify;
+    }
+
+    ul {
+      margin: 10px 0 16px 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      text-align: justify;
+    }
+
+    strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .closing {
+      margin-top: 28px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .signature-script {
+      font-family: 'Caveat', cursive;
+      font-size: 24px;
+      line-height: 1;
+      color: var(--ink);
+      margin-top: 8px;
+    }
+
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+      .toolbar {
+        display: none !important;
+      }
+      .sheet {
+        max-width: none;
+        width: 210mm;
+        min-height: 297mm;
+        box-shadow: none;
+        border-radius: 0;
+      }
+      .letter-header {
+        background: var(--sidebar) !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <span style="font-size:12px; color:#64748b;">Lettera di presentazione standard</span>
+    <button class="btn-black" type="button" onclick="window.print()">Stampa / Salva PDF</button>
+  </div>
+
+  <div class="sheet">
+    <header class="letter-header">
+      <div>
+        <h1>Antonio Di Sipio</h1>
+        <div class="role">Geometra · Catasto · GIS · Python</div>
+      </div>
+      <div class="header-contacts">
+        <div>Miglianico (CH), Abruzzo</div>
+        <div>+39 333 9494056 · <a href="mailto:antonio.disipio@gmail.com">antonio.disipio@gmail.com</a></div>
+        <div><a href="https://www.disipio.io">www.disipio.io</a> · <a href="https://www.linkedin.com/in/antoniodisipio/">linkedin.com/in/antoniodisipio</a></div>
+      </div>
+    </header>
+
+    <main class="letter-body">
+      <div class="meta-row">
+        <span><strong>Oggetto:</strong> Candidatura – Geometra / Tecnico GIS &amp; Gestione Territoriale</span>
+        <span>Miglianico (CH), 16/12/2026</span>
+      </div>
+
+      <p>Gentile Responsabile della Selezione,</p>
+
+      <p>
+        Le sottopongo con interesse la mia candidatura, mettendo a disposizione oltre <strong>16 anni di esperienza</strong>
+        maturata tra libera professione ed enti per lo sviluppo industriale
+        (<em>Consorzio per lo Sviluppo Industriale Chieti–Pescara</em> e <em>A.R.A.P. Abruzzo</em>).
+      </p>
+
+      <p>
+        Nel corso della mia attività ho unito la formazione tecnica tradizionale da Geometra alle moderne tecnologie
+        geospaziali e di automazione, occupandomi in particolare di:
+      </p>
+
+      <ul>
+        <li><strong>Sistemi Informativi Territoriali &amp; WebGIS:</strong> progettazione e gestione di banche dati territoriali con QGIS, QGIS Server, GeoServer, OpenLayers, PostgreSQL/PostGIS e tracciamento reti SINFI;</li>
+        <li><strong>Ambito tecnico-amministrativo e catastale:</strong> istruttorie per insediamenti produttivi, pareri e nulla osta per la posa di infrastrutture, verifica vincoli, pratiche Pregeo e Docfa;</li>
+        <li><strong>Topografia avanzata &amp; CAD/BIM:</strong> rilievi GNSS, stazione totale e fotogrammetria con droni (attestato EASA Open A1/A3), progettazione e restituzione grafica in AutoCAD e Revit;</li>
+        <li><strong>Sviluppo applicativo:</strong> realizzazione di plugin Python per QGIS e strumenti software dedicati all'elaborazione e alla consultazione di dati catastali e cartografici.</li>
+      </ul>
+
+      <p>
+        Mi contraddistinguono precisione operativa, autonomia nell'analisi di problematiche tecnico-territoriali e capacità di
+        collaborare in modo ordinato sia in ufficio sia in modalità ibrida o da remoto.
+      </p>
+
+      <p>
+        Allego il mio Curriculum Vitae e resto a completa disposizione per un colloquio conoscitivo.
+      </p>
+
+      <div class="closing">
+        <div>
+          Cordiali saluti,
+          <div class="signature-script">Antonio Di Sipio</div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>
